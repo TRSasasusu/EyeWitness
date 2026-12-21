@@ -85,7 +85,7 @@ namespace EyeWitness.patches {
                 if (ModifyObjects.Instance.BrambleComputerSand != null) {
                     ModifyObjects.Instance.BrambleComputerSand.SetActive(true);
                 }
-                Observable.Timer(TimeSpan.FromSeconds(11 * 60)).Subscribe(_ => {
+                Observable.Timer(TimeSpan.FromSeconds(WarpTransmitterPatch.SAND_TIME)).Subscribe(_ => {
                     if (ModifyObjects.Instance.BrambleComputerAvailable != null) {
                         ModifyObjects.Instance.BrambleComputerAvailable.SetActive(true);
                     }
