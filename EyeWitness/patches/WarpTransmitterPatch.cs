@@ -97,23 +97,25 @@ namespace EyeWitness.patches {
             if(body == _probe) {
                 var vector = startPlatform.GetPlatformCenter().InverseTransformPoint(body.GetPosition());
                 EyeWitness.Log("Probe received warped body. vector: " + vector);
-                vector = new Vector3(-0.8356f, 0.584f, -0.1411f);
+                //vector = new Vector3(-0.8356f, 0.584f, -0.1411f);
+                vector = new Vector3(0, 2f, 0);
                 var quaternion = startPlatform.GetPlatformCenter().InverseTransformRotation(body.GetRotation());
-                EyeWitness.Log("Probe received warped body. fixed vector: " + vector + ", quaternion: " + quaternion);
+                quaternion = new Quaternion(-0.4884f, 0.5114f, -0.695f, -0.1301f);
+                EyeWitness.Log("Probe received warped body. fixed vector: " + vector + ", fixed quaternion: " + quaternion);
                 {
                     var vector2 = __instance._platformCenter.TransformPoint(vector);
                     var quaternion2 = __instance._platformCenter.rotation * quaternion;
                     body.WarpToPositionRotation(vector2, quaternion2);
                     body.SetVelocity(__instance._owRigidbody.GetPointVelocity(vector2));
                 }
-                //Observable.TimerFrame(1, FrameCountType.FixedUpdate).Subscribe(_ => {
-                Observable.Timer(System.TimeSpan.FromSeconds(0.8f)).Subscribe(_ => {
-                    EyeWitness.Log("Probe received warped body, warping to AT");
-                    var vector2 = __instance._platformCenter.TransformPoint(vector);
-                    var quaternion2 = __instance._platformCenter.rotation * quaternion;
-                    body.WarpToPositionRotation(vector2, quaternion2);
-                    body.SetVelocity(__instance._owRigidbody.GetPointVelocity(vector2));
-                }).AddTo(__instance);
+                ////Observable.TimerFrame(1, FrameCountType.FixedUpdate).Subscribe(_ => {
+                //Observable.Timer(System.TimeSpan.FromSeconds(0.8f)).Subscribe(_ => {
+                //    EyeWitness.Log("Probe received warped body, warping to AT");
+                //    var vector2 = __instance._platformCenter.TransformPoint(vector);
+                //    var quaternion2 = __instance._platformCenter.rotation * quaternion;
+                //    body.WarpToPositionRotation(vector2, quaternion2);
+                //    body.SetVelocity(__instance._owRigidbody.GetPointVelocity(vector2));
+                //}).AddTo(__instance);
             }
         }
     }
