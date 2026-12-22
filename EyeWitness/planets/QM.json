@@ -66,7 +66,50 @@
         "path": "Assets/orclecleprefabs/QMDepth.prefab",
         "parentPath": "Sector_QuantumMoon/State_EYE",
         "isRelativeToParent": true,
-      }
+      },
+      {
+        "path": "TimberHearth_Body/Sector_TH/Sector_Village/Sector_Observatory/Interactables_Observatory/VisibleFrom_Village/QuantumShard_Exhibit/QuantumShard_Root/Rock_TH_Observatory_QRock",
+        "parentPath": "Sector_QuantumMoon/State_EYE/QMDepth/GameObject",
+        "isRelativeToParent": true,
+        "rename": "qm_depth_manifest_rock",
+        "position": {
+          "x": 38.5502,
+          "y": 22.8758,
+          "z": 1.3567
+        },
+        "rotation": {
+          "x": 283.7783,
+          "y": 354.7097,
+          "z": 346.353
+        }
+      },
+      {
+        "path": "TimberHearth_Body/Sector_TH/Sector_Village/Geometry_Village/OtherComponentsGroup/ControlledByProxy_Structures",
+        "rename": "qm_depth_launch_tower",
+        "parentPath": "Sector_QuantumMoon/State_EYE/QMDepth/GameObject",
+        "isRelativeToParent": true,
+        "removeChildren": [
+          "Architecture_Village/BatchedGroup/BatchedMeshRenderers_0",
+          "Architecture_Village/BatchedGroup/BatchedMeshRenderers_1",
+          "Architecture_Village/BatchedGroup/BatchedMeshRenderers_3",
+          "Architecture_Village/BatchedGroup/BatchedMeshRenderers_4",
+          "Architecture_Village/BatchedGroup/BatchedMeshRenderers_5",
+          "Architecture_Village/BatchedGroup/BatchedMeshRenderers_8",
+          "Architecture_Village/BatchedGroup/BatchedMeshRenderers_10",
+        ],
+        "position": {
+          "x": 36.8951,
+          "y": 20.8114,
+          "z": 0.7127
+        },
+        "rotation": {
+          "x": 355.8073,
+          "y": 0,
+          "z": 9.6955
+        },
+        "scale": 0.04,
+        "keepLoaded": true
+      },
     ],
     "translatorText": [
       {
@@ -126,6 +169,23 @@
         },
         "seed": 2
       },
+      {
+        "type": "trailmarker",
+        "xmlFile": "planets/texts/moon_exp_sign.xml",
+        "rename": "text_moon_exp_sign",
+        "parentPath": "Sector_QuantumMoon/State_EYE/QMDepth/GameObject",
+        "isRelativeToParent": true,
+        "position": {
+          "x": 40.1228,
+          "y": 21.4359,
+          "z": 3.6021
+        },
+        "rotation": {
+          "x": 0,
+          "y": 90,
+          "z": 0
+        }
+      }
     ]
   },
   "ShipLog": {

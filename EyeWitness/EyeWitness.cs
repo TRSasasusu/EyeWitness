@@ -16,6 +16,7 @@ namespace EyeWitness {
         EyeModifyObjects _eyeModifyObjects;
         ErnestoManager _ernestoManager;
         DialogueManager _dialogueManager;
+        QMDepthManifestManager _qmDepthManifestManager;
 
         public static void Log(string text, MessageType messageType = MessageType.Message) {
             Instance.ModHelper.Console.WriteLine(text, messageType);
@@ -61,6 +62,7 @@ namespace EyeWitness {
                     _pathToHighEnergyLabManager = new PathToHighEnergyLabManager();
                     _ernestoManager = new ErnestoManager();
                     _dialogueManager = new DialogueManager();
+                    _qmDepthManifestManager = new QMDepthManifestManager();
                 }
                 else if(loadScene == "EyeOfTheUniverse") {
                     _eyeModifyObjects = new EyeModifyObjects();
